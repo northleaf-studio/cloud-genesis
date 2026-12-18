@@ -4,8 +4,8 @@
 This enhanced version transforms the Cloud Genesis migration hub with enterprise-grade 3D visual elements designed to increase engagement and convey scale.
 
 ## Live URLs
-- **Original:** https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing.html
-- **3D Enhanced:** https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
+- **Original:** https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing.html
+- **3D Enhanced:** https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
 
 ## Key 3D Enhancements Implemented
 
@@ -355,5 +355,5 @@ Ready for production deployment with fallback systems for older browsers and mob
 ## Questions or Enhancements?
 
 Contact: BHARATH KUMAR BYRU
-GitHub: bharathk2498
+GitHub: northleaf-studio
 Project: Cloud Genesis

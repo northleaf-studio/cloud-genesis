@@ -4,9 +4,9 @@ Enterprise-grade cloud migration guides for AWS, Azure, and GCP.
 
 ## Live URLs
 
-- **Main Site**: https://bharathk2498.github.io/cloud-genesis/
-- **Landing Page**: https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing.html
-- **AWS Guide**: https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/detailed-guide.html?provider=aws
+- **Main Site**: https://northleaf-studio.github.io/cloud-genesis/
+- **Landing Page**: https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing.html
+- **AWS Guide**: https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/detailed-guide.html?provider=aws
 
 ## Features
 

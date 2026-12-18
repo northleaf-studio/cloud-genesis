@@ -13,7 +13,7 @@ Production-ready 3D enhanced version with:
 - Icon rotation animations
 - Light sweep effects on hover
 
-**Live URL:** https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
+**Live URL:** https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
 
 ### 2. Comparison Showcase (comparison.html)
 Side-by-side comparison tool with:
@@ -22,7 +22,7 @@ Side-by-side comparison tool with:
 - Projected performance metrics
 - Interactive toggle system
 
-**Live URL:** https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/comparison.html
+**Live URL:** https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/comparison.html
 
 ### 3. Technical Documentation (3D-ENHANCEMENTS.md)
 Comprehensive guide covering:
@@ -175,13 +175,13 @@ git push origin main
 ### View Current Implementation
 ```bash
 # Original version
-open https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing.html
+open https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing.html
 
 # 3D Enhanced version
-open https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
+open https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/landing-3d.html
 
 # Comparison showcase
-open https://bharathk2498.github.io/cloud-genesis/docs/migration-hub/comparison.html
+open https://northleaf-studio.github.io/cloud-genesis/docs/migration-hub/comparison.html
 ```
 
 ### Set as Default Landing Page
