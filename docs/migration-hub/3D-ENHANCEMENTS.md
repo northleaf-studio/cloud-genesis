@@ -354,6 +354,5 @@ Ready for production deployment with fallback systems for older browsers and mob
 
 ## Questions or Enhancements?
 
-Contact: BHARATH KUMAR BYRU
 GitHub: northleaf-studio
 Project: Cloud Genesis
